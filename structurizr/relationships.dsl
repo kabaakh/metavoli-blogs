@@ -23,8 +23,7 @@ powerpointFinance -> ceo "Feeds information for board reporting via" {
 }
 
 # Risk Vectors
-excelFinance -> m365Finance "Stored and collaborated on within"
-powerpointFinance -> m365Finance "Stored and collaborated on within"
+# (Implicit: excelFinance and powerpointFinance are hosted within m365Finance)
 m365Finance -> admin "Transports stock-sensitive information to"
 
 # External Relationships
